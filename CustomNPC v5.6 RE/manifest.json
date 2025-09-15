@@ -1,0 +1,18 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "§eMade by: GabriielCraft \nyoutube.com/gabriielcraft \n§2enable all experimental features in world",
+        "name": "Custom NPC V5.6 §e(1.19.40+)",
+        "uuid": "c71fe854-4bbd-4d8d-8553-7a15a20a0442",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 19, 0]
+    },
+    "modules": [
+        {
+            "description": "Feito Por: GabriielCraft",
+            "type": "resources",
+            "uuid": "786c4558-5943-467f-8459-ecffc31c1cec",
+            "version": [1, 0, 0]
+        }
+    ]
+}

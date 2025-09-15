@@ -1,0 +1,40 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "§eMade by: GabriielCraft \nyoutube.com/gabriielcraft \n§2enable all experimental features in world",
+        "name": "Custom NPC V5.6 §e(1.19.40+)",
+				"uuid": "691a98d4-01e8-4e4b-98b1-77abc5efd6a8",
+        "version": [1, 0, 0],
+        "min_engine_version": [ 1, 19, 40 ]
+    },
+    "modules": [
+        {
+            "type": "data",
+						"uuid": "727c1f17-3418-40fe-bac9-3e987548bcae",
+            "version": [1, 0, 0]
+        },
+    	{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "67a76df9-b61e-4e32-b4cf-34f52f34e6b5",
+    		"entry": "scripts/main.js",
+    		"version": "1.0.0"
+    	}
+    ],
+	"dependencies": [
+		{
+			"uuid": "c71fe854-4bbd-4d8d-8553-7a15a20a0442",
+			"version": [ 1, 0, 0 ]
+		},
+		
+		{
+			"module_name": "@minecraft/server",
+			"version": "1.0.0-beta"
+		},
+		{
+			"module_name": "@minecraft/server-ui",
+			"version": "1.0.0-beta"
+		}
+	]
+}
+
