@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "VFarmer Resource Pack", 
+    "description": "Automated farming NPC resource pack",
+    "uuid": "8fa449c8-51bb-457a-8eea-0549af2bebc0",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "3c548767-5c8c-4513-bb07-a64e49890b40",
+      "version": [1, 0, 0]
+    }
+  ]
+}

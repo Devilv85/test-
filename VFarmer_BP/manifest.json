@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "VFarmer Behavior Pack",
+    "description": "Automated farming NPC behavior pack",
+    "uuid": "7c1b3acd-2cad-4b4c-818f-ee61d1f7cd09",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "fd830a6c-7c1f-4410-85b8-c2f5cfe38b06",
+      "version": [1, 0, 0]
+    }
+  ]
+}

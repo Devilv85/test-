@@ -1,0 +1,38 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:spawn_rules": {
+    "description": {
+      "identifier": "vfarmer:farmer",
+      "population_control": "animal"
+    },
+    "conditions": [
+      {
+        "minecraft:spawns_on_surface": {},
+        "minecraft:spawns_on_block_filter": [
+          "minecraft:grass"
+        ],
+        "minecraft:brightness_filter": {
+          "min": 7,
+          "max": 15,
+          "adjust_for_weather": true
+        },
+        "minecraft:difficulty_filter": {
+          "min": "peaceful",
+          "max": "hard"
+        },
+        "minecraft:weight": {
+          "default": 8
+        },
+        "minecraft:herd": {
+          "min_size": 1,
+          "max_size": 3
+        },
+        "minecraft:permute_type": [
+          {
+            "weight": 100
+          }
+        ]
+      }
+    ]
+  }
+}
